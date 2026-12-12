@@ -44,7 +44,7 @@
 
       <div class="legal-header">
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated: <strong>March 17, 2026</strong></p>
+        <p class="legal-meta">Last updated: <strong>December 13, 2026</strong></p>
       </div>
 
       <div class="legal-content">
@@ -98,6 +98,23 @@
           subscription status, expiration date, and in-app currency balance ("drops").
         </p>
 
+        <h3>1.6 Usage Analytics</h3>
+        <p>
+          We use PostHog (hosted in the European Union) to understand how the app is used so we
+          can fix problems and improve features. The app sends usage events such as screens
+          viewed, onboarding steps, books imported or opened, reading session length, analyses
+          started, AI features used, and paywall and purchase steps. These events are tied to
+          your account ID and include basic technical details (app version, device model,
+          operating system, and language), the titles of books you import or analyze, and your
+          personalization quiz answers.
+        </p>
+        <p>
+          We never send the text of your books, your questions, your chat messages, or your
+          email address to PostHog. Analytics data is not used for advertising, is not combined
+          with data from other companies, and is not used to track you across other apps or
+          websites.
+        </p>
+
         <!-- ── 2. Data Collection Summary ── -->
         <h2>2. Data Collection Summary</h2>
 
@@ -136,9 +153,14 @@
               <td>Local only, not uploaded</td>
             </tr>
             <tr>
-              <td>Analytics / Tracking</td>
+              <td>Usage Analytics</td>
+              <td><span class="badge badge-yes">Yes</span></td>
+              <td>Improving the app (PostHog, linked to your account)</td>
+            </tr>
+            <tr>
+              <td>Cross-App Tracking</td>
               <td><span class="badge badge-no">No</span></td>
-              <td>Not collected</td>
+              <td>Not performed</td>
             </tr>
             <tr>
               <td>Advertising Data</td>
@@ -172,13 +194,14 @@
           <li>Respond to your questions and chat messages with AI-generated answers</li>
           <li>Manage your subscription and in-app currency</li>
           <li>Personalize your reading experience based on your quiz responses</li>
+          <li>Understand how features are used so we can fix problems and improve the app</li>
           <li>Provide customer support</li>
         </ul>
 
         <div class="legal-info-card">
           <h4>Important</h4>
           <p>
-            We do <strong>not</strong> use your data for advertising, profiling, or selling to third parties.
+            We do <strong>not</strong> use your data for advertising, track you across other apps or websites, or sell it to third parties.
             Your book content is used solely for generating AI analysis at your request.
           </p>
         </div>
@@ -192,6 +215,7 @@
           <li><strong>OpenRouter</strong> - Routes AI requests to language models (Google Gemini, etc.) for book analysis and chat</li>
           <li><strong>fal.ai</strong> - AI image generation service (FLUX model) for character and event illustrations</li>
           <li><strong>RevenueCat</strong> - Subscription and in-app purchase management</li>
+          <li><strong>PostHog</strong> - Product analytics (EU-hosted); receives usage events as described in section 1.6</li>
           <li><strong>Apple / Google</strong> - Sign-in authentication and payment processing</li>
         </ul>
 
@@ -243,6 +267,7 @@
           <li>All book analyses, generated images, and chat data are deleted</li>
           <li>Your subscription (if active) will remain valid until the end of the billing period but will not renew</li>
           <li>Local data on your device is not automatically deleted — you can uninstall the app to remove it</li>
+          <li>Usage analytics events already sent to PostHog are not removed automatically; email us and we will delete the analytics data tied to your account</li>
         </ul>
 
         <!-- ── 7. Children's Privacy ── -->
