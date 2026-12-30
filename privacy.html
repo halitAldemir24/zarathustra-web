@@ -245,8 +245,7 @@
 
         <h3>5.3 Security Measures</h3>
         <ul>
-          <li>Firebase App Check protects against unauthorized API access</li>
-          <li>Firestore security rules ensure users can only access their own data</li>
+          <li>Firebase Authentication and Firestore security rules ensure users can only access their own data</li>
           <li>Subscription and currency data can only be modified by our servers</li>
           <li>All data transmission uses HTTPS encryption</li>
         </ul>
@@ -262,14 +261,14 @@
 
         <h3>6.2 Account Deletion</h3>
         <p>
-          You can delete your account at any time from the app settings or by visiting our
+          You can delete your account at any time from the Profile tab in the app or by visiting our
           <a href="delete-account.html">Account Deletion page</a>. When you delete your account:
         </p>
         <ul>
-          <li>Your user profile and all associated data are permanently removed from our servers</li>
-          <li>All book analyses, generated images, and chat data are deleted</li>
-          <li>Your subscription (if active) will remain valid until the end of the billing period but will not renew</li>
-          <li>Local data on your device is not automatically deleted — you can uninstall the app to remove it</li>
+          <li>Your user profile and associated server-side data are permanently removed from our servers</li>
+          <li>Book analyses, generated images, support requests, and stored subscription state in your account are deleted</li>
+          <li>If you have an active subscription, you must cancel it separately in App Store or Google Play. Deleting your account does not automatically stop billing</li>
+          <li>If you delete your account from within the app, local app data on that device is cleared during the deletion flow. Data stored locally on your other devices remains until removed there</li>
           <li>Usage analytics events already sent to PostHog are not removed automatically; email us and we will delete the analytics data tied to your account</li>
         </ul>
 
