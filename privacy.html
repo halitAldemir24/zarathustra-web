@@ -44,7 +44,7 @@
 
       <div class="legal-header">
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated: <strong>December 13, 2026</strong></p>
+        <p class="legal-meta">Last updated: <strong>December 30, 2026</strong></p>
       </div>
 
       <div class="legal-content">
@@ -212,7 +212,8 @@
 
         <ul>
           <li><strong>Firebase (Google)</strong> - Authentication, cloud database (Firestore), file storage, and cloud functions</li>
-          <li><strong>OpenRouter</strong> - Routes AI requests to language models (Google Gemini, etc.) for book analysis and chat</li>
+          <li><strong>Anthropic</strong> - Claude language models, our main AI provider for book analysis, chat, and writing image descriptions</li>
+          <li><strong>OpenRouter</strong> - Routes some AI requests to other language models (such as Google Gemini), for example as a backup during book analysis</li>
           <li><strong>fal.ai</strong> - AI image generation service (FLUX model) for character and event illustrations</li>
           <li><strong>RevenueCat</strong> - Subscription and in-app purchase management</li>
           <li><strong>PostHog</strong> - Product analytics (EU-hosted); receives usage events as described in section 1.6</li>
@@ -220,8 +221,10 @@
         </ul>
 
         <p>
-          When you use AI features, portions of your book content and queries are sent to these
-          services for processing. Each service is governed by their own privacy policies.
+          When you use AI features, your book content (for a book analysis, this can be the full
+          text of the book), your questions, and your chat messages are sent to the AI services
+          above for processing. Each service is governed by its own privacy policy. See section
+          6.3 for how long Anthropic keeps this data.
         </p>
 
         <!-- ── 5. Data Storage & Security ── -->
@@ -269,6 +272,17 @@
           <li>Local data on your device is not automatically deleted — you can uninstall the app to remove it</li>
           <li>Usage analytics events already sent to PostHog are not removed automatically; email us and we will delete the analytics data tied to your account</li>
         </ul>
+
+        <h3>6.3 Data Processed by Anthropic</h3>
+        <p>
+          Anthropic stores the content we send for AI processing, and the responses it generates,
+          for up to 30 days and then deletes them automatically. It may keep content longer where
+          the law requires it, or where content is flagged as violating its usage policies (up to
+          2 years). By default, Anthropic does not use this data to train its models. Deleting a
+          book analysis or your account does not remove these copies early; they expire on this
+          schedule. For details, see
+          <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener">Anthropic's data retention policy</a>.
+        </p>
 
         <!-- ── 7. Children's Privacy ── -->
         <h2>7. Children's Privacy</h2>
